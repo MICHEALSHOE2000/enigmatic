@@ -18,8 +18,8 @@ const ContactSection = () => {
               <Phone size={20} className="text-primary mt-1 shrink-0" />
               <div>
                 <p className="font-semibold text-foreground">Phone</p>
-                <a href="tel:+2341234567890" className="text-muted-foreground hover:text-primary transition-colors">
-                  +234 123 456 7890
+                <a href="tel:+2348155730106" className="text-muted-foreground hover:text-primary transition-colors">
+                  +234 815 573 0106
                 </a>
               </div>
             </div>

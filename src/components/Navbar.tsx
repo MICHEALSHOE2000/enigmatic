@@ -33,7 +33,7 @@ const Navbar = () => {
         </ul>
 
         <a
-          href="https://wa.me/1234567890?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
+          href="https://wa.me/2348155730106?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden md:inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2 rounded-md text-sm font-semibold hover:opacity-90 transition-opacity"
@@ -64,7 +64,7 @@ const Navbar = () => {
             ))}
             <li>
               <a
-                href="https://wa.me/1234567890?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
+                href="https://wa.me/2348155730106?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2 rounded-md text-sm font-semibold"

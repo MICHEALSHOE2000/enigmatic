@@ -106,36 +106,49 @@ const MenuSection = () => {
 
         {/* Items grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {menuData[active].items.map((item) => (
-            <div
-              key={item.name}
-              className="bg-card border border-border rounded-lg overflow-hidden hover:gold-border-glow transition-all duration-300 group"
-            >
-              <div className="aspect-square overflow-hidden">
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  loading="lazy"
-                  width={640}
-                  height={640}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <div className="p-5">
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="font-heading text-lg font-semibold text-foreground">
-                    {item.name}
-                  </h3>
-                  <span className="text-primary font-heading text-lg font-bold whitespace-nowrap">
-                    {item.price}
-                  </span>
+          {menuData[active].items.map((item) => {
+            const waLink = `https://wa.me/2348155730106?text=${encodeURIComponent(
+              `Hello I want to order from Enigmatic Grills & Liquor: ${item.name}`
+            )}`;
+            return (
+              <a
+                href={waLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                key={item.name}
+                className="block cursor-pointer bg-card border border-border rounded-lg overflow-hidden hover:gold-border-glow transition-all duration-300 group relative"
+              >
+                <div className="aspect-square overflow-hidden relative">
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    loading="lazy"
+                    width={640}
+                    height={640}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-background/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 backdrop-blur-sm">
+                    <span className="text-primary font-bold tracking-widest uppercase border-2 border-primary px-6 py-3 rounded-md bg-background/80 flex items-center gap-2">
+                       🟢 Order Now
+                    </span>
+                  </div>
                 </div>
-                {item.description && (
-                  <p className="text-muted-foreground text-sm mt-2">{item.description}</p>
-                )}
-              </div>
-            </div>
-          ))}
+                <div className="p-5">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-heading text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
+                      {item.name}
+                    </h3>
+                    <span className="text-primary font-heading text-lg font-bold whitespace-nowrap">
+                      {item.price}
+                    </span>
+                  </div>
+                  {item.description && (
+                    <p className="text-muted-foreground text-sm mt-2">{item.description}</p>
+                  )}
+                </div>
+              </a>
+            );
+          })}
         </div>
       </div>
     </section>

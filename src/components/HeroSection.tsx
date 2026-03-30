@@ -36,7 +36,7 @@ const HeroSection = () => {
             🔥 View Menu
           </a>
           <a
-            href="https://wa.me/1234567890?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
+            href="https://wa.me/2348155730106?text=Hello%20I%20want%20to%20order%20from%20Enigmatic%20Grills%20%26%20Liquor"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-primary text-primary px-8 py-3.5 rounded-md font-semibold text-sm uppercase tracking-wider hover:bg-primary hover:text-primary-foreground transition-all gold-border-glow"
